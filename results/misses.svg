@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="492" viewBox="0 0 900 492" role="img" aria-labelledby="title desc">
+<title id="title">Пропущенные проникновения</title>
+<desc id="desc">Девять настроек датчика. По три столбца для каждого значения вероятности обнаружения.</desc>
+<rect width="900" height="492" fill="#FFFFFF"/>
+<g fill="#17263C" font-family="Arial, sans-serif">
+<text x="48" y="48" font-size="30" text-anchor="start" font-weight="700">Пропущенные проникновения</text>
+<text x="48" y="77" font-size="17" text-anchor="start" font-weight="400">Количество за 100 000 часов на настройку</text>
+<rect x="294" y="100" width="16" height="16" rx="3" fill="#087C73"/>
+<text x="316" y="114" font-size="16" text-anchor="start" font-weight="400">0,5%</text>
+<rect x="430" y="100" width="16" height="16" rx="3" fill="#3560AF"/>
+<text x="452" y="114" font-size="16" text-anchor="start" font-weight="400">2%</text>
+<rect x="566" y="100" width="16" height="16" rx="3" fill="#9C4C17"/>
+<text x="588" y="114" font-size="16" text-anchor="start" font-weight="400">5%</text>
+<text x="48" y="114" font-size="16" text-anchor="start" font-weight="700">Вероятность ложной тревоги</text>
+<path d="M 96 400.0 H 844" stroke="#D9E0EA"/>
+<text x="86" y="405.0" font-size="16" text-anchor="end" font-weight="400">0</text>
+<path d="M 96 362.85714285714283 H 844" stroke="#D9E0EA"/>
+<text x="86" y="367.85714285714283" font-size="16" text-anchor="end" font-weight="400">100</text>
+<path d="M 96 325.7142857142857 H 844" stroke="#D9E0EA"/>
+<text x="86" y="330.7142857142857" font-size="16" text-anchor="end" font-weight="400">200</text>
+<path d="M 96 288.57142857142856 H 844" stroke="#D9E0EA"/>
+<text x="86" y="293.57142857142856" font-size="16" text-anchor="end" font-weight="400">300</text>
+<path d="M 96 251.42857142857142 H 844" stroke="#D9E0EA"/>
+<text x="86" y="256.42857142857144" font-size="16" text-anchor="end" font-weight="400">400</text>
+<path d="M 96 214.28571428571428 H 844" stroke="#D9E0EA"/>
+<text x="86" y="219.28571428571428" font-size="16" text-anchor="end" font-weight="400">500</text>
+<path d="M 96 177.14285714285714 H 844" stroke="#D9E0EA"/>
+<text x="86" y="182.14285714285714" font-size="16" text-anchor="end" font-weight="400">600</text>
+<path d="M 96 140.0 H 844" stroke="#D9E0EA"/>
+<text x="86" y="145.0" font-size="16" text-anchor="end" font-weight="400">700</text>
+<rect x="138" y="184.57" width="46" height="215.43" fill="#087C73"/>
+<text x="161" y="178.57142857142858" font-size="14" text-anchor="middle" font-weight="700">580</text>
+<rect x="199" y="161.54" width="46" height="238.46" fill="#3560AF"/>
+<text x="222" y="155.54285714285714" font-size="14" text-anchor="middle" font-weight="700">642</text>
+<rect x="260" y="187.17" width="46" height="212.83" fill="#9C4C17"/>
+<text x="283" y="181.17142857142858" font-size="14" text-anchor="middle" font-weight="700">573</text>
+<text x="222" y="430" font-size="16" text-anchor="middle" font-weight="700">70%</text>
+<rect x="385" y="287.83" width="46" height="112.17" fill="#087C73"/>
+<text x="408" y="281.8285714285714" font-size="14" text-anchor="middle" font-weight="700">302</text>
+<rect x="446" y="284.86" width="46" height="115.14" fill="#3560AF"/>
+<text x="469" y="278.8571428571429" font-size="14" text-anchor="middle" font-weight="700">310</text>
+<rect x="507" y="284.86" width="46" height="115.14" fill="#9C4C17"/>
+<text x="530" y="278.8571428571429" font-size="14" text-anchor="middle" font-weight="700">310</text>
+<text x="469" y="430" font-size="16" text-anchor="middle" font-weight="700">85%</text>
+<rect x="632" y="356.54" width="46" height="43.46" fill="#087C73"/>
+<text x="655" y="350.54285714285714" font-size="14" text-anchor="middle" font-weight="700">117</text>
+<rect x="693" y="363.60" width="46" height="36.40" fill="#3560AF"/>
+<text x="716" y="357.6" font-size="14" text-anchor="middle" font-weight="700">98</text>
+<rect x="754" y="363.23" width="46" height="36.77" fill="#9C4C17"/>
+<text x="777" y="357.2285714285714" font-size="14" text-anchor="middle" font-weight="700">99</text>
+<text x="716" y="430" font-size="16" text-anchor="middle" font-weight="700">95%</text>
+<text x="470" y="464" font-size="16" text-anchor="middle" font-weight="400">Вероятность обнаружения при проникновении</text>
+</g></svg>
